@@ -1,0 +1,14 @@
+D:\BankWithdrawlScenerio\BankWithdrawlScenerio\bin\Debug\net8.0\BankWithdrawlScenerio.exe
+D:\BankWithdrawlScenerio\BankWithdrawlScenerio\bin\Debug\net8.0\BankWithdrawlScenerio.deps.json
+D:\BankWithdrawlScenerio\BankWithdrawlScenerio\bin\Debug\net8.0\BankWithdrawlScenerio.runtimeconfig.json
+D:\BankWithdrawlScenerio\BankWithdrawlScenerio\bin\Debug\net8.0\BankWithdrawlScenerio.dll
+D:\BankWithdrawlScenerio\BankWithdrawlScenerio\bin\Debug\net8.0\BankWithdrawlScenerio.pdb
+D:\BankWithdrawlScenerio\BankWithdrawlScenerio\obj\Debug\net8.0\BankWithdrawlScenerio.GeneratedMSBuildEditorConfig.editorconfig
+D:\BankWithdrawlScenerio\BankWithdrawlScenerio\obj\Debug\net8.0\BankWithdrawlScenerio.AssemblyInfoInputs.cache
+D:\BankWithdrawlScenerio\BankWithdrawlScenerio\obj\Debug\net8.0\BankWithdrawlScenerio.AssemblyInfo.cs
+D:\BankWithdrawlScenerio\BankWithdrawlScenerio\obj\Debug\net8.0\BankWithdrawlScenerio.csproj.CoreCompileInputs.cache
+D:\BankWithdrawlScenerio\BankWithdrawlScenerio\obj\Debug\net8.0\BankWithdrawlScenerio.dll
+D:\BankWithdrawlScenerio\BankWithdrawlScenerio\obj\Debug\net8.0\refint\BankWithdrawlScenerio.dll
+D:\BankWithdrawlScenerio\BankWithdrawlScenerio\obj\Debug\net8.0\BankWithdrawlScenerio.pdb
+D:\BankWithdrawlScenerio\BankWithdrawlScenerio\obj\Debug\net8.0\BankWithdrawlScenerio.genruntimeconfig.cache
+D:\BankWithdrawlScenerio\BankWithdrawlScenerio\obj\Debug\net8.0\ref\BankWithdrawlScenerio.dll
